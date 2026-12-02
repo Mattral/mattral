@@ -12,17 +12,17 @@
 
 ---
 
-## What I actually do
+## What I do
 
 I work in the space between clean research ideas and the messy reality of clusters that fail, data that drifts, and models that need to stay honest in production.
 
-Work at my employer is not public. Everything here is my own, and each README says what was measured and what was not.
+Work at my employer is not public. Everything here is my own, and each project’s README has the measurements behind its numbers.
 
 ---
 
 ## Upstream contributions
 
-Small fixes in core infrastructure, all merged:
+Merged fixes in projects other people depend on:
 
 | Project | What was fixed | Link |
 |---------|----------------|------|
@@ -34,7 +34,7 @@ Small fixes in core infrastructure, all merged:
 
 ## Selected work
 
-> I'd rather have a few things that are real than many that just look good on a profile.
+Built from scratch. Each one links to its measurements.
 
 | Project | What it is | Measured |
 | ------- | ---------- | -------- |
